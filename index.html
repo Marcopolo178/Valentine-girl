@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+    <h1>Just For You My Love ❤️</h1>
+
+    <div id="quiz">
+
+        <div class="question">
+            <p>Are you feeling perfect today? ✨</p>
+            <button onclick="answer(true, this)">Yes</button>
+            <button onclick="answer(false, this)">No</button>
+        </div>
+
+        <div class="question">
+            <p>Did you take care of yourself today? 🌸</p>
+            <button onclick="answer(true, this)">Yes</button>
+            <button onclick="answer(false, this)">No</button>
+        </div>
+
+        <div class="question">
+            <p>Do you enjoy my presence when I'm with you? 💕</p>
+            <button onclick="answer(true, this)">Yes</button>
+            <button onclick="answer(false, this)">No</button>
+        </div>
+
+    </div>
+
+    <div id="result" class="hidden">
+        <h2>Your Perfect Level 💖</h2>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <h3 id="perfectMessage"></h3>
+
+        <div class="paths">
+            <button onclick="showKnow()">💌 Something you need to know</button>
+            <button onclick="showRemember()">💖 Something you need to always remember</button>
+        </div>
+
+        <p id="finalText"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
